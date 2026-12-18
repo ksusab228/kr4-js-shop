@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кофейное меню coffeeOK: классика, молочные и холодные напитки.">
+  <title>Главная · coffeeOK</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/catalog.js"></script>
+  <script defer src="js/modal.js"></script>
+  <script defer src="js/validation.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">coffee<span>OK</span><span class="brand__dot" aria-hidden="true">.</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <details class="mobile-menu">
+          <summary>Меню</summary>
+          <ul class="site-nav__list site-nav__list--mobile">
+          <li><a class="site-nav__link" href="index.html" aria-current="page">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">О напитках</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span data-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html">Заказ</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+        </details>
+        <ul class="site-nav__list site-nav__list--wide">
+          <li><a class="site-nav__link" href="index.html" aria-current="page">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">О напитках</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span data-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html">Заказ</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container site-main" id="content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">Кофейня coffeeOK</p>
+        <h1 id="hero-title">Кофе.<br>И всё <em>OK.</em></h1>
+        <p class="hero__intro">Первый глоток — и день уже удался. Выберите свой кофе в меню.</p>
+        <div class="actions"><a class="button" href="catalog.html">Смотреть меню</a><a href="#advantages">Почему coffeeOK</a></div>
+      </div>
+      <figure class="hero__media">
+        <img src="images/hero.webp"
+            srcset="images/hero-360.webp 360w, images/hero-540.webp 540w, images/hero.webp 768w"
+            sizes="(min-width: 768px) min(48vw, 610px), calc(100vw - 32px)"
+            alt="Чашка кофе с рисунком из молочной пены на коричневом блюдце" width="768" height="512" fetchpriority="high">
+      </figure>
+    </section>
+    <section class="section" id="popular">
+      <div class="section__heading"><h2>Любимчики меню</h2><a href="catalog.html">Весь каталог <span aria-hidden="true">↗</span></a></div>
+      <div class="product-grid" id="popular-grid"></div>
+    </section>
+    <section class="section" id="advantages">
+      <h2>За что нас любят</h2>
+      <div class="benefits">
+        <article><h3>Мелем перед чашкой</h3><p>Свежий помол сохраняет аромат зёрен.</p></article>
+        <article><h3>Классика и эксперименты</h3><p>От эспрессо до холодного кофе с апельсином.</p></article>
+        <article><h3>Меню без загадок</h3><p>Состав, объём и цена указаны для каждого напитка.</p></article>
+      </div>
+    </section>
+    <section class="section callout" id="contacts">
+      <div><h2>Уже выбрали кофе?</h2><p>Проверьте корзину перед оформлением заказа.</p></div>
+      <div class="actions"><a class="button" href="cart.html">К корзине</a><a href="contacts.html">Контакты</a></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="brand" href="index.html">coffee<span>OK</span><span class="brand__dot" aria-hidden="true">.</span></a>
+      <p>coffeeOK · Учебный проект</p>
+      <a href="index.html#popular">Популярные напитки</a>
+    </div>
+  </footer>
+  <div id="toast" role="status"></div>
+</body>
+</html>
+
+

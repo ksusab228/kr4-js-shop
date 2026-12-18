@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебная форма заявки на напиток coffeeOK.">
+  <title>Заявка · coffeeOK</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/catalog.js"></script>
+  <script defer src="js/modal.js"></script>
+  <script defer src="js/validation.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">coffee<span>OK</span><span class="brand__dot" aria-hidden="true">.</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <details class="mobile-menu">
+          <summary>Меню</summary>
+          <ul class="site-nav__list site-nav__list--mobile">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">О напитках</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span data-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html" aria-current="page">Заказ</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+        </details>
+        <ul class="site-nav__list site-nav__list--wide">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">О напитках</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span data-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html" aria-current="page">Заказ</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container site-main" id="content" tabindex="-1">
+    <h1>Оформление заказа</h1>
+    <p>Учебная заявка. Используйте вымышленные данные. Все поля обязательны.</p>
+    <div class="order-layout">
+      <form class="note stack" id="order" novalidate>
+        <label>Имя<input name="customer" autocomplete="given-name" required aria-describedby="customer-error"></label>
+        <small id="customer-error"></small>
+        <label>Электронная почта<input type="email" name="email" autocomplete="email" required aria-describedby="email-error"></label>
+        <small id="email-error"></small>
+        <label>Телефон<input type="tel" name="phone" placeholder="+7 999 123-45-67" autocomplete="tel" required aria-describedby="phone-error"></label>
+        <small id="phone-error"></small>
+        <button class="button">Подготовить заявку</button>
+        <div role="status" id="status"></div>
+      </form>
+      <aside class="note stack"><h2>Ваш заказ</h2><div id="items"></div>
+        <strong id="total"></strong><a href="cart.html">Изменить корзину</a><a href="catalog.html">В каталог</a>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="brand" href="index.html">coffee<span>OK</span><span class="brand__dot" aria-hidden="true">.</span></a>
+      <p>coffeeOK · Учебный проект</p>
+      <a href="index.html#popular">Популярные напитки</a>
+    </div>
+  </footer>
+  <div id="toast" role="status"></div>
+</body>
+</html>
+

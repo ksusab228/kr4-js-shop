@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контактная информация учебной кофейни coffeeOK.">
+  <title>Контакты · coffeeOK</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <link rel="stylesheet" href="css/shop.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/catalog.js"></script>
+  <script defer src="js/modal.js"></script>
+  <script defer src="js/validation.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">coffee<span>OK</span><span class="brand__dot" aria-hidden="true">.</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <details class="mobile-menu">
+          <summary>Меню</summary>
+          <ul class="site-nav__list site-nav__list--mobile">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">О напитках</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span data-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html">Заказ</a></li>
+          <li><a class="site-nav__link" href="contacts.html" aria-current="page">Контакты</a></li>
+        </ul>
+        </details>
+        <ul class="site-nav__list site-nav__list--wide">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">О напитках</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span data-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html">Заказ</a></li>
+          <li><a class="site-nav__link" href="contacts.html" aria-current="page">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container site-main" id="content" tabindex="-1">
+    <header class="page-head"><p class="eyebrow">coffeeOK</p><h1>Контакты</h1><p>Контактная информация демонстрационной кофейни.</p></header>
+    <section class="contacts" aria-labelledby="contact-title">
+      <div class="note">
+        <h2 id="contact-title">Связаться с нами</h2>
+        <address><a href="mailto:hello@coffeeok.example">hello@coffeeok.example</a></address>
+        <p>Адрес приведён для примера.</p>
+        <div class="actions"><a class="button" href="order.html">Открыть форму заявки</a><button type="button" class="button button--outline" id="contact-info">Режим работы</button></div>
+      </div>
+      <img class="contacts__image" src="images/hero.webp"
+            srcset="images/hero-360.webp 360w, images/hero-540.webp 540w, images/hero.webp 768w"
+            sizes="(min-width: 768px) min(48vw, 610px), calc(100vw - 32px)"
+            alt="Чашка кофе с рисунком из молочной пены на коричневом блюдце" width="768" height="512">
+    </section>
+    <section class="section feedback" aria-labelledby="feedback-title">
+      <h2 id="feedback-title">Обратная связь</h2>
+      <p>Поля со звёздочкой обязательны. Для проверки используйте вымышленные данные.</p>
+      <dialog open class="order-panel" aria-label="Учебная форма обратной связи">
+        <form class="order-form" method="dialog">
+          <div class="order-form__field">
+            <label for="feedback-name">Имя *</label>
+            <input id="feedback-name" name="name" autocomplete="given-name" required>
+          </div>
+          <div class="order-form__field">
+            <label for="feedback-email">Электронная почта *</label>
+            <input id="feedback-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="order-form__field">
+            <label for="feedback-text">Сообщение *</label>
+            <textarea id="feedback-text" name="message" rows="4" required></textarea>
+          </div>
+          <div class="actions"><button type="submit" class="button">Проверить сообщение</button></div>
+        </form>
+      </dialog>
+      <div class="order-result">
+        <p>Поля заполнены правильно. Сообщение осталось в браузере.</p>
+        <a class="button" href="contacts.html#feedback-title">Написать ещё</a>
+      </div>
+    </section>
+    <dialog class="modal" id="hours" aria-labelledby="hours-title">
+      <h2 id="hours-title">Режим работы</h2>
+      <p>Пример графика кофейни: ежедневно с 09:00 до 20:00.</p>
+      <form method="dialog"><button class="button" autofocus>Закрыть</button></form>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="brand" href="index.html">coffee<span>OK</span><span class="brand__dot" aria-hidden="true">.</span></a>
+      <p>coffeeOK · Учебный проект</p>
+      <a href="index.html#popular">Популярные напитки</a>
+    </div>
+  </footer>
+  <div id="toast" role="status"></div>
+</body>
+</html>
+
