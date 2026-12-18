@@ -1,0 +1,137 @@
+/* Сначала — узкий экран. Базовые сетки в style.css одноколоночные. */
+body { overflow-wrap: anywhere; }
+main:focus { outline: none; }
+:focus-visible { outline: 3px solid #78320f; outline-offset: 3px; }
+.skip-link { z-index: 5; }
+.site-nav__list--wide { display: none; }
+.mobile-menu summary {
+  padding: .65rem 1rem;
+  background: var(--sand);
+  border-radius: 1.5rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+.site-header__inner:has(.mobile-menu[open]) .site-nav { flex-basis: 100%; }
+.mobile-menu[open] summary { width: fit-content; }
+.site-nav__list--mobile { display: grid; gap: .3rem; padding-top: .6rem; }
+.site-nav__link { width: 100%; min-height: 44px; padding: .65rem .85rem; }
+.hero__media img { aspect-ratio: 1.5; }
+.hero__copy { padding-bottom: 0; }
+.hero h1 { font-size: clamp(3rem, 13vw, 5rem); }
+.actions .button, .order-form .button { width: 100%; }
+.product-card__bottom a, .actions > a:not(.button) {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+.catalog, .order-layout { gap: 1.25rem; }
+.filters, .order-form__options, .order-form__field, .order-layout__main,
+.drink__details, .note, .order-panel, .order-form { min-width: 0; }
+.filters { margin: 0; padding: 0; border: 0; }
+.filters legend { font: bold 1.6rem/1.2 var(--display); margin-bottom: .7rem; }
+.filters__choices { display: flex; flex-wrap: wrap; gap: .5rem; }
+.filters label, .order-form__options div, .order-form__consent {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+}
+.filters label {
+  padding: .5rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: 1.4rem;
+  cursor: pointer;
+}
+.filters label:has(:checked), .order-form__options div:has(:checked) { background: var(--sand); }
+.filters label:focus-within { outline: 2px solid var(--roast); }
+input[type="radio"], input[type="checkbox"] {
+  flex-shrink: 0;
+  margin: 0;
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: var(--caramel);
+}
+.catalog:has([value="flat"]:checked) .product-card:not(#flat-menu),
+.catalog:has([value="espresso"]:checked) .product-card:not(#espresso-menu),
+.catalog:has([value="bumble"]:checked) .product-card:not(#bumble-menu) { display: none; }
+.order-form { grid-template-columns: minmax(0, 1fr); }
+.order-form__field input, .order-form textarea { min-width: 0; min-height: 48px; }
+.order-form input::placeholder, .order-form textarea::placeholder { color: #705344; opacity: 1; }
+.order-form__options label, .order-form__consent label {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  flex: 1;
+  cursor: pointer;
+}
+.feedback { max-width: 52rem; }
+.feedback .order-panel, .feedback .order-result { margin-top: 1rem; }
+.modal { max-height: 85dvh; overflow-y: auto; }
+.back-top { right: .5rem; bottom: .5rem; }
+body:has(.back-top) .site-footer { padding-right: 3.5rem; }
+.drink__table { display: block; }
+.drink__table caption { display: block; }
+.drink__table thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.drink__table tbody { display: grid; gap: .6rem; }
+.drink__table tbody tr {
+  display: grid;
+  padding: .65rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--paper);
+}
+.drink__table tbody :is(th, td) { border: 0; padding: 0; }
+
+@media (min-width: 32rem) {
+  .actions .button { width: auto; }
+  .drink__table { display: table; }
+  .drink__table caption { display: table-caption; }
+  .drink__table thead {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+  }
+  .drink__table tbody { display: table-row-group; }
+  .drink__table tbody tr { display: table-row; background: transparent; }
+  .drink__table tbody :is(th, td) { border: 1px solid var(--line); padding: .6rem; }
+}
+@media (min-width: 40rem) {
+  .container { width: min(100% - 3rem, 75rem); }
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .order-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .order-form > :nth-child(n+3) { grid-column: 1 / -1; }
+}
+@media (min-width: 48rem) {
+  .mobile-menu { display: none; }
+  .site-header__inner:has(.mobile-menu[open]) .site-nav { flex-basis: auto; }
+  .site-nav__list--wide { display: flex; }
+  .site-nav__link { padding-inline: .65rem; }
+  .hero { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); }
+  .hero h1 { font-size: clamp(4rem, 8.5vw, 8rem); }
+  .hero__media img { aspect-ratio: 1.16; }
+  .benefits { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .drink, .contacts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 60rem) {
+  html { scroll-padding-top: 6rem; }
+  .site-header { position: sticky; top: 0; }
+  .catalog { grid-template-columns: 14rem minmax(0, 1fr); gap: 2rem; }
+  .filters__choices { flex-direction: column; }
+  .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .product-grid--catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .order-layout { grid-template-columns: minmax(0, 2fr) minmax(14rem, 1fr); }
+}
+@media (min-width: 60rem) and (min-height: 34rem) {
+  .catalog__filters { position: sticky; top: 6rem; }
+}
+@media (min-width: 75rem) {
+  .product-grid--catalog { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
